@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cửa hàng Rau Quả Tươi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Cửa hàng Rau Quả Tươi</h1>
+    <button id="logoutBtn" class="logout-btn">Đăng xuất</button>
+
+    <div class="form-container">
+      <h3>Thêm / Sửa sản phẩm</h3>
+      <input type="hidden" id="productId">
+      <input type="text" id="productName" placeholder="Tên sản phẩm">
+      <input type="number" id="productPrice" placeholder="Giá (VNĐ)">
+      <input type="text" id="productImage" placeholder="URL hình ảnh">
+      <input type="text" id="productType" placeholder="Loại (Rau hoặc Quả)">
+      <button onclick="saveProduct()">Lưu sản phẩm</button>
+    </div>
+
+    <h2>Danh sách sản phẩm</h2>
+    <div id="productList" class="product-list"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
